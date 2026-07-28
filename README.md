@@ -8,7 +8,7 @@
 
 ## Overview
 
-MedVault (backend codename `MediAgent`) is a full-stack healthcare platform built around a simple idea: medical records are scattered across clinics, PDFs, and photos of prescriptions, and nobody — including the patient — has the full picture. MedVault centralizes that data, uses OCR and LLM agents to structure it automatically, and layers on OTP-gated doctor access, medication adherence tracking, an AI-generated health score, and an emergency QR profile for first responders.
+MedVault is a full-stack healthcare platform built around a simple idea: medical records are scattered across clinics, PDFs, and photos of prescriptions, and nobody — including the patient — has the full picture. MedVault centralizes that data, uses OCR and LLM agents to structure it automatically, and layers on OTP-gated doctor access, medication adherence tracking, an AI-generated health score, and an emergency QR profile for first responders.
 
 ## Key Features
 
